@@ -1,4 +1,7 @@
-## Tokens to guard against CSRF attacks (**needs testing and refinement**)
+## Tokens to guard against CSRF attacks
+
+_[**needs testing and refinement**]_
+
 From https://groups.google.com/d/msg/joomla-dev-general/4hxxLCNVyGY/X7HskC0cWUMJ
 
 Add `<?php echo JHtml::_('form.token'); ?>` to your calling extension and then check for it with `JSession::checkToken() or jexit(JText::_('JINVALID_TOKEN'));`
