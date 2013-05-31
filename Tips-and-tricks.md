@@ -1,3 +1,9 @@
+## Tokens to guard against CSRF attacks (**needs testing and refinement**)
+From https://groups.google.com/d/msg/joomla-dev-general/4hxxLCNVyGY/X7HskC0cWUMJ
+
+Add `<?php echo JHtml::_('form.token'); ?>` to your calling extension and then check for it with `JSession::checkToken() or jexit(JText::_('JINVALID_TOKEN'));`
+
+
 ## Cache Busting
 Add a random string, such as the date, to the request URL so that it doesn't get cached by the browser.
 
