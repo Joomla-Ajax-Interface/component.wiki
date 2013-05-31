@@ -8,7 +8,7 @@ Add a random string, such as the date, to the request URL so that it doesn't get
 ## Checking the AJAX request
 Add, and then check for, beginning and end tokens.
 
-It's quite common the request contains warnings or output from other extensions. For example an other plugin that's not working properly or a server that's throwing warnings at raw html output (I encountered them both). By checking for a unique beginning and end token and removing the other data you will solve this issue. Nicholas uses this code, I suggest to use different unique characters:
+Requests may contains warnings or output from other extensions. By checking for a unique beginning and end token and removing the other data you will solve this issue. [Nicholas](https://github.com/nikosdion) uses this code, I suggest to use different unique characters:
 
     // Protect from unauthorized access
     defined('_JEXEC') or die();
