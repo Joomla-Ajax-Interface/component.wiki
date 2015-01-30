@@ -10,12 +10,11 @@ Here is a sample how to accomplish this (e.g. code in mod_your_module.php):
 `$itemID = $active->id;`
 
 `$script = "jQuery.ajax({`
-		`url : 'index.php?option=com_ajax&module=your_module&method=getData&format=raw&Itemid=" . $itemID . "',`
-		`type : 'get',`
-		`error: function (request, error, error_reason)  {`
-		   `jQuery('#mydiv').html('<b>Ajax Error</b><br>Request Status: '+ request.status +' (' +error_reason + ')'); },`
-		`success: function(data) {`
-		   `jQuery('#mydiv').html( data); },`
-		`async : true`
-	`});";`
+ `url : 'index.php?option=com_ajax&module=your_module&method=getData&format=raw&Itemid=" . $itemID . "',`
+ type : 'get',`
+`error: function (request, error, error_reason)  {`
+   `jQuery('#mydiv').html('<b>Ajax Error</b><br>Request Status: '+ request.status +' (' +error_reason + ')'); },`
+`success: function(data) {`
+   `jQuery('#mydiv').html( data); },`
+   `async : true` `});";`
 `$document->addScriptDeclaration($script);`
