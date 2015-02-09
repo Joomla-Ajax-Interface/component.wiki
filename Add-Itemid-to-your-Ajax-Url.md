@@ -7,7 +7,10 @@ Here is a sample how to accomplish this (e.g. code in mod_your_module.php):
  $app = JFactory::getApplication(); 
  $menu    = $app->getMenu(); 
  $active  = $menu->getActive(); 
- $itemID  = $active->id; 
+ if (isset($active))
+   $itemID = $active->id;
+ else
+   $itemID = 0;
 </pre> 
 Your ajax url would then be:
 <pre>
